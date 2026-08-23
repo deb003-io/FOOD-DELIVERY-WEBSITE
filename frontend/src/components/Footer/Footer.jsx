@@ -7,7 +7,7 @@ const Footer = () => {
     <div className="footer" id="footer">
       <div className="footer-content">
         <div className="footer-content-left">
-          <img src={assets.logo} alt="" />
+          <p className="footer-copyright">Copyright 2026 © DEBAFOOD.com - All Rights Reserved.</p>
           <p>
             Lorem ipsum dolor sit, amet consectetur adipisicing elit. Cumque
             nostrum iure suscipit maiores non harum incidunt unde magnam
